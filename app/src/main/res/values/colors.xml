@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink_primary">#F2A2BD</color>
+    <color name="pink_soft">#FED3DD</color>
+    <color name="mint_light">#F0F9F8</color>
+    <color name="mint_mid">#C6E6E3</color>
+    <color name="mint_deep">#82BFB7</color>
+    <color name="bg_dark">#EDFED3DD</color>
+
+
+    <color name="bg_surface">#C6E6E3</color>
+    <color name="text_primary">#82BFB7</color>
+    <color name="text_secondary">#F2A2BD</color>
+
+    <color name="cell_normal_bg">#FED3DD</color>
+    <color name="cell_win_bg">#82BFB7</color>
+    <color name="x_color">#F2A2BD</color>
+    <color name="o_color">#82BFB7</color>
+</resources>
