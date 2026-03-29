@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#FFF7FB</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="cell_normal_bg">#FFEAF2</color>
+    <color name="cell_win_bg">#BFEDE3</color>
+    <color name="mint_deep">#5FBFAE</color>
+    <color name="mint_light">#F3FFFB</color>
+    <color name="mint_mid">#D8F3EC</color>
+    <color name="o_color">#4FAF9F</color>
+    <color name="pink_primary">#E78FB3</color>
+    <color name="pink_soft">#FFF1F6</color>
+    <color name="text_primary">#B05C86</color>
+    <color name="text_secondary">#7AAEA5</color>
+    <color name="x_color">#D96C9D</color>
+    <string name="app_name">TicTacToe</string>
+    <style name="Theme.TicTacToe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorPrimaryVariant">@color/pink_primary</item>
+        <item name="colorOnPrimary">@color/mint_light</item>
+
+        <item name="colorSecondary">@color/mint_deep</item>
+        <item name="colorSecondaryVariant">@color/mint_deep</item>
+        <item name="colorOnSecondary">@color/mint_light</item>
+
+        <item name="android:statusBarColor">@color/pink_primary</item>
+        <item name="android:navigationBarColor">@color/mint_light</item>
+        <item name="android:windowBackground">@color/mint_light</item>
+    </style>
+    <style name="TicCellStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:background">@drawable/bg_cell</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>

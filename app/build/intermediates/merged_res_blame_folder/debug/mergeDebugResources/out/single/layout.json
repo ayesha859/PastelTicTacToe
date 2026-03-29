@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-mergeDebugResources-34:\\layout\\activity_player_setup.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-main-37:\\layout\\activity_player_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-mergeDebugResources-34:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.tictactoe.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.example.tictactoe.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-mergeDebugResources-34:\\layout\\activity_game.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.2.1\\com.example.tictactoe.app-main-37:\\layout\\activity_game.xml"
+    }
+]
